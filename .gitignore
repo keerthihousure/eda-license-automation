@@ -1,0 +1,20 @@
+# Database (auto-generated)
+db/licenses.db
+
+# Generated reports
+reports/
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db

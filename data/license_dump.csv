@@ -1,0 +1,16 @@
+license_id,tool_name,vendor,feature,total_seats,used_seats,assigned_user,assigned_team,expiry_date,region,status
+LIC-001,Cadence Virtuoso,Cadence,virtuoso,50,42,john.doe@infineon.com,Design Team A,2024-02-15,APAC,Active
+LIC-002,Synopsys VCS,Synopsys,vcs_mx,30,28,jane.smith@infineon.com,Verification Team,2024-02-10,EMEA,Active
+LIC-003,Mentor Questa,Siemens EDA,questa_sim,20,18,bob.kumar@infineon.com,Design Team B,2024-02-20,Americas,Active
+LIC-004,Cadence Innovus,Cadence,innovus,15,10,alice.wong@infineon.com,Layout Team,2024-03-01,APAC,Active
+LIC-005,Synopsys Design Compiler,Synopsys,dc_ultra,25,25,raj.patel@infineon.com,Synthesis Team,2024-02-08,EMEA,Active
+LIC-006,Mentor HyperLynx,Siemens EDA,hyperlynx,10,3,mike.chen@infineon.com,Signal Integrity,2024-04-15,Americas,Active
+LIC-007,Cadence Spectre,Cadence,spectre,40,35,priya.nair@infineon.com,Analog Team,2024-02-25,APAC,Active
+LIC-008,Synopsys PrimeTime,Synopsys,primetime,20,19,omar.ali@infineon.com,Timing Team,2024-02-12,EMEA,Active
+LIC-009,Mentor Calibre,Siemens EDA,calibre_drv,35,30,lucia.roman@infineon.com,DRC Team,2024-05-10,Americas,Active
+LIC-010,Cadence Encounter,Cadence,encounter,12,12,kevin.park@infineon.com,PnR Team,2024-02-07,APAC,Expiring Soon
+LIC-011,Synopsys StarRC,Synopsys,starrc,18,14,sarah.jones@infineon.com,Extraction Team,2024-03-20,EMEA,Active
+LIC-012,Mentor ModelSim,Siemens EDA,modelsim,22,8,tom.nguyen@infineon.com,RTL Team,2024-06-30,Americas,Active
+LIC-013,Cadence JasperGold,Cadence,jaspergold,8,7,nina.das@infineon.com,Formal Team,2024-02-05,APAC,Expiring Soon
+LIC-014,Synopsys Formality,Synopsys,formality,15,11,arun.menon@infineon.com,Formal Verify,2024-02-18,EMEA,Active
+LIC-015,Mentor Xpedition,Siemens EDA,xpedition,10,5,clara.hoffman@infineon.com,PCB Team,2024-07-22,Americas,Active
