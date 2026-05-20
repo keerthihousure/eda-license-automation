@@ -161,5 +161,5 @@ Replacing this manual process with automation delivered:
 ## Author
 
 **Keerthi Housure Srinivas**
-Senior Data Analyst | Business Intelligence | SQL & Power BI
+
 [LinkedIn](https://www.linkedin.com/in/srinivaskeerthi) | Chicago, IL
